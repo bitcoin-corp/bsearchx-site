@@ -1,16 +1,37 @@
-<!doctype html><html><head><meta charset="utf-8"><style>
-html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#0b0a09;color:#f3ecdc;font-family:-apple-system,"SF Pro Display","Helvetica Neue",Arial,sans-serif}
-.c{position:relative;width:1200px;height:630px;padding:72px 80px;box-sizing:border-box;background:radial-gradient(900px 500px at 85% 30%,rgba(245,184,0,.13),transparent 60%)}
-.b{display:flex;align-items:center;gap:10px;font-size:40px;font-weight:700;letter-spacing:-1px}.b svg{height:58px}
-h1{font-size:118px;line-height:.98;letter-spacing:-5px;margin:58px 0 0;font-weight:800}h1 span{color:#f5b800}
-p{font-size:30px;color:#a8a194;margin:28px 0 0;max-width:640px;line-height:1.35}
-.t{position:absolute;right:80px;top:150px;width:360px;border:1px solid rgba(243,236,220,.16);border-radius:28px;background:#12110f;padding:22px}
-.m{padding:12px 16px;border-radius:18px;margin:10px 0;font-size:21px;line-height:1.35}.i{background:#1d1b18;width:80%}.o{background:rgba(245,184,0,.14);border:1px solid rgba(245,184,0,.3);width:75%;margin-left:auto}
-.pill{display:inline-block;font:600 15px Menlo,monospace;letter-spacing:1.5px;color:#93b4ff;border:1px solid rgba(147,180,255,.4);border-radius:99px;padding:5px 12px}
-.s{font:500 15px Menlo,monospace;color:#7a746a;margin-top:14px}
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Source of og-bsearchx-v2.png (1200x630). Render with headless Chrome at 1200x630. The result counts are real
+     (bchatx.com search/suggest for "scammers", signed out, 3 Dec 2026); change them only to what the search returns.
+     The page never shows people, so the card doesn't either. -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#0b0a09;color:#f3ecdc;font-family:'IBM Plex Sans'}
+.c{position:relative;width:1200px;height:630px;background:radial-gradient(900px 500px at 85% 30%,rgba(245,184,0,.14),transparent 60%)}
+.b{position:absolute;left:72px;top:56px;display:flex;align-items:center;gap:12px;font:700 36px/1 'Space Grotesk';letter-spacing:-.02em}.b svg{height:50px}
+.eye{position:absolute;left:72px;top:150px;font:600 18px/1 'Space Grotesk';letter-spacing:.16em;color:#93b4ff;text-transform:uppercase}
+h1{position:absolute;left:72px;top:184px;margin:0;font:700 104px/.96 'Space Grotesk';letter-spacing:-.045em}h1 span{background:linear-gradient(180deg,#ffe58a,#ffd24d 55%,#c98f00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.meta{position:absolute;left:72px;top:418px;width:560px;font:500 24px/1.35 'Space Grotesk';color:#cfc8b8}
+.pill{position:absolute;left:72px;top:498px;display:inline-flex;align-items:center;height:54px;padding:0 26px;border-radius:999px;background:linear-gradient(180deg,#ffe58a,#ffd24d 55%,#c98f00);color:#000;font:700 22px/1 'Space Grotesk'}
+.url{position:absolute;left:72px;bottom:36px;font:500 19px/1 'IBM Plex Mono';color:#8a837a}
+.t{position:absolute;right:72px;top:120px;width:440px;border:1px solid rgba(255,210,77,.35);border-radius:26px;background:#12110f;padding:24px;box-shadow:0 40px 90px -30px rgba(245,184,0,.4)}
+.q{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:16px;background:#1d1b18;font:500 22px/1 'IBM Plex Sans'}
+.q svg{flex:none}
+ul{list-style:none;margin:18px 0 0;padding:0}
+li{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-top:1px solid #24221e;font:600 21px/1 'Space Grotesk'}
+li span{font:500 16px/1 'IBM Plex Mono';color:#93b4ff}
 </style></head><body><div class="c">
-<div class="b"><svg viewBox="23 8 74 100"><mask id="h"><rect width="140" height="140" fill="#fff"/><circle cx="60" cy="72" r="15" fill="#000"/></mask><g fill="#F5B800" mask="url(#h)"><polygon points="45,12 45,72 27,72 27,30"/><circle cx="60" cy="72" r="33"/></g></svg><span>bSearch<span style="color:#93b4ff">X</span></span></div>
+<div class="b"><svg viewBox="23 8 74 100"><mask id="h"><rect width="140" height="140" fill="#fff"/><circle cx="60" cy="72" r="15" fill="#000"/></mask><g fill="#F5B800" mask="url(#h)"><polygon points="45,12 45,72 27,72 27,30"/><circle cx="60" cy="72" r="33"/></g></svg><span>Search<span style="color:#93b4ff">X</span></span></div>
+<div class="eye">Search · live</div>
 <h1>Search<br><span>the chain.</span></h1>
-<p>Fast search across posts, apps and tokens on Bitcoin. Coming to bWalletX.</p>
-<div class="t"><span class="pill">SEARCH</span><div class="m i">vexvoid</div><div class="m o">3 tokens · 12 posts · 1 room</div><div class="s">Sponsored results labelled</div></div>
+<div class="meta">Public rooms, tokens and Spaces on bChatX.</div>
+<div class="pill">Search now</div>
+<div class="url">bsearchx.com</div>
+<div class="t">
+  <div class="q"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a8a194" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>scammers</div>
+  <ul>
+    <li>Rooms<span>2</span></li>
+    <li>Tokens<span>1</span></li>
+    <li>Spaces<span>1</span></li>
+  </ul>
+</div>
 </div></body></html>
