@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>bSearchX: search the chain</title>
     <link rel="canonical" href="https://bsearchx.com/" />
-    <meta name="description" content="bSearchX: fast search across posts, apps, tokens and people on Bitcoin, inside bWalletX. Sponsored results always labelled. Coming soon." />
+    <meta name="description" content="bSearchX: search public rooms, tokens and Spaces on bChatX. Posts, people and media come next. Sponsored results, when they come, will always be labelled." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bsearchx.com/" />
     <meta property="og:site_name" content="bSearchX" />
     <meta property="og:title" content="bSearchX. Search the chain." />
-    <meta property="og:description" content="Fast search across posts, apps and tokens on Bitcoin. Coming to bWalletX." />
+    <meta property="og:description" content="Search public rooms, tokens and Spaces. Posts, people and media come next." />
     <meta property="og:image" content="https://bsearchx.com/og-bsearchx-v1.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -32,35 +32,33 @@
     <main>
       <div class="wrap">
         <header class="hero">
-          <div>
-            <p class="eyebrow">bSearchX · coming to bWalletX</p>
-            <h1>Search<br /><span>the chain.</span></h1>
-            <p class="lede">One search box for everything on Bitcoin: posts, apps, tokens, rooms and people. Fast, and honest about what's paid.</p>
-            <div class="ctas">
-              <a class="btn gold" href="https://web.bwalletx.com/m/ask-b?ask=I%20want%20early%20access%20to%20bSearchX">Tell b you want early access</a>
-              <a class="btn ghost" href="https://bwalletx.com/get?from=bsearchx">Get bWalletX</a>
-            </div>
-            <p class="note">bSearchX is not built yet. This page says plainly what is live and what is coming.</p>
+          <p class="eyebrow">bSearchX · part of the bWalletX family</p>
+          <h1>Search<br /><span>the chain.</span></h1>
+          <p class="lede">One search box for Bitcoin. Today it finds public rooms, tokens and Spaces on bChatX. Posts, people and media come next.</p>
+          <form class="search" id="search" role="search" action="https://www.bchatx.com/discover" method="get">
+            <label class="vh" for="q">Search rooms, tokens and Spaces</label>
+            <svg class="glass" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
+            <input id="q" name="q" type="search" placeholder="Search rooms, tokens and Spaces" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="64" aria-describedby="search-status" />
+            <button class="go" type="submit">Search</button>
+          </form>
+          <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+          <div class="results" id="results" hidden></div>
+          <p class="try" id="try">Try <a href="/?q=scam">scam</a> <a href="/?q=vex">vex</a> <a href="/?q=terror">terror</a></p>
+          <div class="ctas">
+            <a class="btn gold" href="https://web.bwalletx.com/m/ask-b?ask=I%20want%20early%20access%20to%20bSearchX">Tell b you want early access</a>
+            <a class="btn ghost" href="https://bwalletx.com/get?from=bsearchx">Get bWalletX</a>
           </div>
-          <div>
-            <div class="thread" aria-hidden="true">
-              <div class="top"><strong>vexvoid</strong><span class="mode">Search</span></div>
-              <div class="msg in">Token · $VEX · room open</div>
-              <div class="msg in">12 posts · 3 Spaces</div>
-              <div class="msg out">Sponsored · clearly labelled</div>
-              <div class="safety">Results from the chain, not a walled garden</div>
-            </div>
-            <p class="illus">Illustration of the planned design.</p>
-          </div>
+          <p class="note">Results come from bChatX's public directory and open in bChatX. You don't need to sign in. Nothing here is paid for; if that changes, those results will say Sponsored.</p>
         </header>
       </div>
       <section class="band" id="what" aria-labelledby="wh">
         <div class="wrap">
           <p class="eyebrow">What it finds</p>
           <h2 id="wh">Everything public on chain, in one place.</h2>
+          <p class="sub">Today: rooms, tokens and Spaces. The rest is on the way, and the status list below says which is which.</p>
           <div class="grid">
             <div><h3>Posts</h3><p>Posts from every Bitcoin social app, not just one.</p></div>
-            <div><h3>Tokens and rooms</h3><p>Find a token and jump straight into its room.</p></div>
+            <div><h3>Rooms, tokens and Spaces</h3><p>Find a public room, a token and its holders' room, or a Space, and open it in bChatX.</p></div>
             <div><h3>Apps</h3><p>Find bApps by what they do.</p></div>
             <div><h3>Media</h3><p>Music, films, writing and pictures minted on chain.</p></div>
             <div><h3>Paid is labelled</h3><p>Paid placements always say Sponsored. Ranking you can't see isn't search.</p></div>
@@ -73,8 +71,10 @@
           <p class="eyebrow">Honest status</p>
           <h2 id="sth">What's live today, and what isn't.</h2>
           <ul class="status">
-            <li><span class="tag live">Live</span><span class="t">bWalletX, where search will live<small>Web, Chrome extension, iPhone and Android.</small></span></li>
-            <li><span class="tag soon">Coming</span><span class="t">Search across posts, tokens, rooms and apps</span></li>
+            <li><span class="tag live">Live</span><span class="t">Search rooms, tokens and Spaces<small>From bChatX's public directory, on this page. Results open in bChatX.</small></span></li>
+            <li><span class="tag live">Live</span><span class="t">bWalletX<small>Web, Chrome extension, iPhone and Android.</small></span></li>
+            <li><span class="tag soon">Coming</span><span class="t">Posts from every Bitcoin social app</span></li>
+            <li><span class="tag soon">Coming</span><span class="t">People search</span></li>
             <li><span class="tag soon">Coming</span><span class="t">Media search</span></li>
             <li><span class="tag soon">Coming</span><span class="t">Sponsored results, always labelled</span></li>
           </ul>
@@ -86,5 +86,6 @@
     </div>
   <script src="https://unpkg.com/@bwalletx/connect@0.5.0/dist/bwalletx-connect.global.js" integrity="sha384-1XiN/accJppMI7qXUHzNrUAdUWIotONkjNy7rZBrwcvPxDCFk1yC83JY2c4LZ8gg" crossorigin="anonymous"></script>
 <script src="/bwx-connect.js"></script>
+<script src="/search.js"></script>
 </body>
 </html>
