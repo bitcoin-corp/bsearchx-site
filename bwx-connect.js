@@ -1,7 +1,7 @@
 /* Connect bWalletX (client only, no server). Put <span data-bwx-connect></span> in the header and load this after
    @bwalletx/connect's global build. Asks the wallet for your identity key over BRC-100: the bWalletX extension or
-   the iPhone/Android app's in-app browser answer straight away; otherwise a QR pairs the phone app (or paste the
-   link into web.bwalletx.com). Once connected, bWalletX wears this site's /.well-known/bwalletx-theme.json.
+   the iPhone/Android app's in-app browser answer straight away; otherwise one sheet asks which way to connect
+   (phone QR or the app, the extension, or the web wallet). Once connected, bWalletX wears this site's /.well-known/bwalletx-theme.json.
    It is a connection, not a sign-in: nothing here proves who you are to a server. */
 (() => {
   const C = window.bWalletXConnect;
@@ -51,8 +51,12 @@
     try {
       let wallet;
       if (interactive) {
-        modal = C.pairingModal({ title: 'Connect bWalletX' });
-        ({ wallet } = await C.connectBwalletX({ pairing: modal }));
+        // connect 0.9.3: bWalletX in this browser connects at once; otherwise one sheet asks which way
+        // (phone QR / app, extension, web wallet), remembering the last way used on this device.
+        const list = await C.discoverWallets({ pairing: () => (modal = C.pairingModal({ title: 'Connect bWalletX' })) });
+        const pick = list.find(C.isPresentBwalletX) || (await C.chooseWallet(list, { title: 'Connect bWalletX' }));
+        if (!pick) return;
+        ({ wallet } = await pick.connect({ identity: false }));
       } else {
         const f = await C.discoverBwalletX(800);
         if (!f) return;
